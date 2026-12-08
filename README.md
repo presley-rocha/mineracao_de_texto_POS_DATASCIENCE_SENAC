@@ -8,9 +8,9 @@ Repositório criado para atividade prática e desenvolvimento das aulas da disci
 [![GitHub](https://badgen.net/badge/GitHub/presley-rocha/black?icon=github)](https://github.com/presley-rocha) 
 [![GitHub](https://badgen.net/badge/GitHub/theminas/black?icon=github)](https://github.com/theminas)
 
-## 📌 Metodologia: CRISP-DM
+## 📌 Metodologia: 
 
-Para este projeto vamos adotar o seu desenvolvimento seguindo as diretrizes da metodologia **CRISP-DM** (*Cross-Industry Standard Process for Data Mining*), dividida nas seguintes fases:
+Para este projeto vamos adotar o seu desenvolvimento seguindo as diretrizes da metodologia--------- dividida nas seguintes fases:
 
 ---
 ```mermaid
